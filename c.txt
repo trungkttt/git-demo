@@ -1,3 +1,4 @@
 dong 1
 dong 2
 fast1
+sua doi c
